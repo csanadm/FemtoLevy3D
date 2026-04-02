@@ -11,11 +11,11 @@ ExeDir        = ./
 PROGRAMS = $(notdir $(basename $(shell ls $(SrcDir)/*.cc)))
 
 CXX           = g++
-CFLAGS        = -O3 -Wall -fPIC -fno-inline -std=c++11 -I$(WrkDir)/$(SrcDir) -I/star/u/kincses/boost/boost_1_82_0/
-#CFLAGS        = -O3 -Wall -fPIC -fno-inline -std=c++14 -I$(WrkDir)/$(SrcDir) -I/star/u/kincses/boost/boost_1_82_0/
+CFLAGS        = -O3 -Wall -fPIC -fno-inline -std=c++11 -I$(WrkDir)/$(SrcDir)
+#CFLAGS        = -O3 -Wall -fPIC -fno-inline -std=c++14 -I$(WrkDir)/$(SrcDir)
 LD            = g++
 LDFLAGS       = -O3 
-RFLAGS        = $(CFLAGS) $(ROOTCFLAGS) -I/star/u/kincses/boost/boost_1_82_0/
+RFLAGS        = $(CFLAGS) $(ROOTCFLAGS)
 RLIBS         = $(ROOTLIBS) $(SYSLIBS)
 RGLIBS        = $(ROOTGLIBS) $(SYSLIBS)
 
