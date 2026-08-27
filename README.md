@@ -2,6 +2,8 @@
 
  Bose-Einstein correlation function integral calculation based on a 3D, not necessarily spherical Lévy source, incorporating the Coulomb final-state interaction. Most of the integrals can be performed analytically, only very well behaving integrals remain, similarly to <a href="https://github.com/csanadm/CoulCorrLevyIntegral/">https://github.com/csanadm/CoulCorrLevyIntegral/</a>.
 
+These codes form the basis of the publication _A self-consistent calculation of non-spherical Bose–Einstein correlation functions with Coulomb final-state interaction_, <a href="https://doi.org/10.1140/epjc/s10052-026-15776-z">Eur.Phys.J.C **86** (2026) 5, 560</a> [<a href="https://arxiv.org/abs/2601.19626">arXiv:2601.19626</a>] by M. I. Nagy, M. Csanád, and D. Kincses. The authors of the paper jointly developed all the codes in this repository.
+
 ## Description
 This package contains a calculation for quantum-statistical correlation functions, including Coulomb-correction, based on anlytic results and final numerical integration.
 
