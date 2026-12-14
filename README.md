@@ -71,3 +71,8 @@ For the calculation to work, the following libraries are needed:
 
 ### 2D differences
 <img width="600" alt="coulcorrcompare 2D Cdiff" src="https://github.com/user-attachments/assets/759b0bc7-f480-4c0d-a0b7-aff0b6eb499f" />
+
+
+### Example 3D fit to synthetic data
+Slices of the synthetic data ($30^3$ bins, true parameters $\alpha=1.3$, $R_{\mathrm{out}}=6$ fm, $R_{\mathrm{side}}=5$ fm, $R_{\mathrm{long}}=7$ fm, $\lambda=0.8$) and of the fit from `coulcorrfit3D.cc`, along each axis with the other two momentum components in the lowest bin
+<img width="600" alt="coulcorrfit3D" src="images/coulcorrfit3D.png" />
