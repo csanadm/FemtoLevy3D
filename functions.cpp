@@ -1,4 +1,7 @@
 #include "functions.h"
+#include "basics.h"
+
+using namespace std;
 
 // for the Lanczos approximation of the gamma function
 const double lanczos_coeff[9] = {

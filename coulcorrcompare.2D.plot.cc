@@ -96,6 +96,7 @@ void Print2x2(const char* what,
   }
 
   c->Print(Form("coulcorrcompare.2D.%s.pdf",what));
+  c->Print(Form("coulcorrcompare.2D.%s.png",what));
 }
 
 int main()

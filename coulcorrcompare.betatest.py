@@ -31,3 +31,4 @@ plt.text(0.3, 0.9, param_text, transform=plt.gca().transAxes,
 
 plt.tight_layout()
 plt.savefig("coulcorrcompare.betatest.png")
+plt.savefig("coulcorrcompare.betatest.pdf")

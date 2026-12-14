@@ -43,4 +43,5 @@ for i, ax in enumerate(axs):
 fig.subplots_adjust(left=0.08, right=1.00, top=0.95, bottom=0.15, wspace=0.00)
 
 plt.savefig("coulcorrtest.png", dpi=300)
+plt.savefig("coulcorrtest.pdf")
 plt.show()

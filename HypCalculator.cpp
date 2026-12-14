@@ -1,4 +1,8 @@
 #include "HypCalculator.h"
+#include <cmath>
+
+using namespace std;
+
 const complex<double> I = complex<double>(0., 1.);
 const double EPSILON = 1e-12;
 const double EPSILON_ABC = 1e-6;
@@ -43,11 +47,6 @@ HypCalculator::HypCalculator()
   tilde_nu0 = complex<double>(0., 0.);
   sinhpieta_pieta = complex<double>(0., 0.);
 
-};
-
-HypCalculator::HypCalculator(const HypCalculator& myHypCalculator)
-{
-  is_eta_initialized = myHypCalculator.is_eta_initialized;
 }
 
 complex<double> HypCalculator::Gauss_2F1_series0(const complex<double> _a, const complex<double> _b, const complex<double> _c, const double x)
@@ -55,7 +54,7 @@ complex<double> HypCalculator::Gauss_2F1_series0(const complex<double> _a, const
   complex<double> result(0., 0);
   if(fabs(x) < 0.9999)
   {
-    complex<double> n(0., 0.);
+    double n = 0.;
     complex<double> term(1., 0);
     result = term;
     while(abs(term) > EPSILON)
@@ -131,7 +130,7 @@ complex<double> HypCalculator::Gauss_2F1_series0(const double x)
   complex<double> result(-9999., 0);
   if(fabs(x) < 0.9999)
   {
-    complex<double> n(0., 0.);
+    double n = 0.;
     complex<double> term(1., 0);
     result = term;
     while(abs(term) > EPSILON)
@@ -149,7 +148,7 @@ complex<double> HypCalculator::Gauss_2F1_series0_minus(const double x)
   complex<double> result(-9999., 0);
   if(fabs(x) < 0.9999)
   {
-    complex<double> n(0., 0.);
+    double n = 0.;
     complex<double> term(1., 0);
     result = term;
     while(abs(term) > EPSILON)
@@ -193,7 +192,7 @@ complex<double> HypCalculator::Gauss_2F1_1overx_spec_c1(const double x)
   complex<double> aux(-x, 0.);
   if(fabs(1./x) < 0.9999)
   {
-    complex<double> s = - eta * log(aux) + tilde_s0eta; // ide beírtam egy mínuszt
+    complex<double> s = - eta * log(aux) + tilde_s0eta;
     complex<double> nu = tilde_nu0 / x;
     double n = 0.;
     complex<double> sum = nu * s;
