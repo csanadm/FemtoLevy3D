@@ -41,6 +41,8 @@ For the calculation to work, the following libraries are needed:
 - [**coulcorrcompare.betatest.py**](coulcorrcompare.betatest.py): A `python` plotter for the $\beta_{T}$-dependence of the relative difference, calculated via `coulcorrcompare.betatest.cc`
 - [**coulcorrcompare.2D.cc**](coulcorrcompare.2D.cc): Comparing the new 3D calculation to the approximation, a 2D version
 - [**coulcorrcompare.2D.plot.cc**](coulcorrcompare.2D.plot.cc): A `ROOT` plotter for the results of `coulcorrcompare.2D.cc`
+- [**coulcorrfit3D.cc**](coulcorrfit3D.cc): An example 3D fit with `Minuit2`, to synthetic data generated from the model with known parameters and Gaussian noise; the bins are evaluated in parallel threads
+- [**coulcorrfit3D.py**](coulcorrfit3D.py): A `python` plotter for slices of the synthetic data and the fit, from `coulcorrfit3D.cc`
 
 
 ## Running the codes
@@ -48,6 +50,7 @@ For the calculation to work, the following libraries are needed:
 - One shall run `./coulcorrtest.exe > coulcorrtest.out` and then `python coulcorrtest.py` to produce a test plot (can edit `coulcorrtest.cc` to make the plot for different parameters).
 - The code `coulcorrcompare.cc` should also be run as  `./coulcorrcompare.exe > coulcorrcompare.out`, which then can be plotted as `python coulcorrcompare.py`.
 - Similarly, `./coulcorrcompare.betatest.exe > coulcorrcompare.betatest.txt` and then `python coulcorrcompare.betatest.py` produce the $\beta_{T}$-dependence plot.
+- `./coulcorrfit3D.exe [bins per axis] [threads] [random seed]` (defaults: 30, all cores, 12345) runs the example fit and prints the fitted parameters next to the true ones; then `python coulcorrfit3D.py` plots slices of data and fit. With the default $30^3$ = 27000 bins, one $\chi^2$ evaluation takes about 35 s divided by the number of threads, and the fit needs about 300 evaluations; for a quick test, use e.g. 10 bins per axis.
 - `./coulcorrcompare.2D.exe` writes `coulcorrcompare.2D.root`, which is then plotted by `./coulcorrcompare.2D.plot.exe`.
 
 ## Usage and accuracy
